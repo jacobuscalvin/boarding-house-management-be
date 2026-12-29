@@ -4,6 +4,18 @@ This repository currently implements the backend vertical slice for the **Intera
 
 The full architecture and contract baseline live in the workspace [`docs/`](../docs/) folder. The scope amendment for this slice is documented in [floor-plan-feature.md](../docs/floor-plan-feature.md).
 
+## Related repositories
+
+This project is developed as three sibling folders; clone them side by side so the `../docs/` links work:
+
+| Folder | Repository | Purpose |
+| --- | --- | --- |
+| `bhm-be-go` | <https://github.com/jacobuscalvin/boarding-house-management-be> | This Go backend |
+| `bhm-fe-react` | <https://github.com/jacobuscalvin/boarding-house-management-fe> | React frontend |
+| `docs` | <https://github.com/jacobuscalvin/boarding-house-management-docs> | Architecture, API, database, and roadmap documents |
+
+If the docs folder is missing: `git clone https://github.com/jacobuscalvin/boarding-house-management-docs.git ../docs`. Working agreements for contributors and AI agents are in [AGENTS.md](AGENTS.md).
+
 ## What is implemented
 
 - Opaque cookie sessions (`HttpOnly`, `SameSite=Lax`, configurable `Secure`) with CSRF protection for every authenticated unsafe request.
